@@ -1,0 +1,22 @@
+Is the model solution equivalent to the ground truth answer? If the model solution is semantically the same, just phrased differently, accept the solution.
+
+Note that if answer options are provided, the model solution may be in the form of the corresponding letter, e.g. A, (A), \text{{A}}. Accept all formats.
+
+## Output Format
+- Generate "YES" or "NO". 
+- Do not generate anything else.
+
+## Inputs
+Here are the problem, model solution, and ground truth answer:
+
+[Question]
+{question}
+
+[Answer Options]
+{answer_options}
+
+[Ground Truth Answer]
+{answer_steps}
+
+[Model Solution]
+{predicted_steps}

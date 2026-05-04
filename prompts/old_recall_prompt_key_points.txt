@@ -1,0 +1,44 @@
+Your task is to match the ground truth
+key points with the provided model solution.
+
+## Input Format
+1. Problem: The original question/task. Answer options are provided if available.
+2. Answer: The ground truth final answer
+3. Ground Truth Key Points: Essential points required for deriving the correct answer
+4. A solution of a model
+
+## Matching Process
+- You need to match each ground truth key point with the model solution provided.
+- Match Criteria:
+    - Each ground truth key point should be a key part of the solution.
+    - You should judge all the ground truth key points for whether there is a match in the solution
+
+## Output Format
+[
+    {{
+        "key_point_index": <integer>,
+        "key_point": <key point>,
+        "judgment": "Matched" | "Unmatched"
+    }},
+    ...
+]
+
+## Additional Rules
+1. Only output the JSON array with no additional information.
+2. Judge each ground truth key point in order without omitting any key points.
+
+## Inputs
+Here are the problem, answer, model solution, and ground truth key point:
+
+[Question]
+{question}
+{answer_options}
+
+[Ground Truth Answer]
+{answer}
+
+[Ground Truth Key Points]
+{answer_steps}
+
+[Model Solution]
+{predicted_steps}

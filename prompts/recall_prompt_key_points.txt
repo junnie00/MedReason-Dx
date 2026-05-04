@@ -1,0 +1,48 @@
+Your task is to match the ground truth key points with the key points provided by an AI model.
+
+## Input Format
+1. Problem: The original question/task. Answer options are provided if available.
+2. Answer: The ground truth final answer.
+3. Ground Truth Steps: Essential steps required for deriving the correct answer.
+4. Ground Truth Key Ponits: Key points in the ground truth steps.
+5. Key points provided by an AI model.
+
+## Matching Process
+- You need to determine how many of the key points provided by the AI model are actually present in the ground truth key points.
+- You should pay attention to how many keywords are successfully found by the AI ​​model.
+- Match Criteria:
+    - When a given key point matches a ground truth keypoint, it means that they have similar meanings in the context of this issue.
+    - You should judge all the ground truth key points for whether there is a match in the key points provided by the AI model.
+    
+## Output Format
+[
+    {{
+        "key_point_index": <integer>,
+        "key_point": <key point>,
+        "judgment": "Matched" | "Unmatched"
+    }},
+    ...
+]
+
+## Additional Rules
+1. Only output the JSON array with no additional information.
+2. Judge each ground truth key point in order without omitting any key point.
+
+## Inputs
+Here are the problem, answer, ground truth steps, ground truth key points and key points provided by the AI model:
+
+[Question]
+{question}
+{answer_options}
+
+[Ground Truth Answer]
+{answer}
+
+[Ground Truth Steps]
+{answer_steps}
+
+[Ground Truth Key Ponits]
+{key_words}
+
+[Key points provided by the AI model]
+{provided_key_words}

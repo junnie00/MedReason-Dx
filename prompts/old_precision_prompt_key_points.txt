@@ -1,0 +1,47 @@
+Your task is to evaluate the correctness of each step of a model's solution.
+
+## Input Format
+1. Problem: The original question/task. Answer options are provided if available.
+2. Answer: The ground truth final answer
+3. Ground truth key pointss: Essential points required for deriving the correct answer
+4. A solution of a model (split into predicted steps)
+
+## Task
+For each predicted step in the model solution,
+- it must be directly related to one or more ground truth key points.
+- if there is no direct match, the step must not contradict the ground truth key points and must have valid logical reasoning.
+
+### Judgement Categories
+- Match: Aligns with ground truth key points
+- Reasonable: Valid but not in ground truth key points
+- Wrong: Invalid or contradictory
+- N/A: For background information steps
+
+### Output Requirements
+1. The output must be JSON only without any other content or formatting. Do not add ```json, etc.
+2. The length of the JSON list must be the same as the number of steps in model solution.
+
+### Output Format
+[
+    {{
+        "step_index": <integer>,
+        "judgment": "Match" | "Reasonable" | "Wrong" | "N/A",
+        "matched_key_point: <if judgment is "Match", add the matched ground truth key point. otherwise, add null>
+    }}
+]
+
+## Inputs
+Here are the problem, answer, model solution (predicted steps), and ground truth key points:
+
+[Question]
+{question}
+{answer_options}
+
+[Ground Truth Answer]
+{answer}
+
+[Ground Truth Key Points]
+{answer_steps}
+
+[Model Solution (Predicted Steps)]
+{predicted_steps}

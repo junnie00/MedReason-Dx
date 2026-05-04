@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+key.env
+*.log
+runs/
+logs/
+dataset/
+eval_files/
+hf_dataset_release/
+.codex/
+.worker_home/
+auth_*.json
+config_*.toml

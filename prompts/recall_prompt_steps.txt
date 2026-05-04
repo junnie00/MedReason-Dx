@@ -1,0 +1,47 @@
+Your task is to match the ground truth
+steps with the provided model solution.
+
+## Input Format
+1. Problem: The original question/task. Answer options are provided if available.
+2. Answer: The ground truth final answer
+3. Ground Truth Steps: Essential steps required for deriving the correct answer
+4. A solution of a model
+
+## Matching Process
+- You need to match each ground truth step with the model solution provided.
+- Match Criteria:
+    - Each ground truth step should exactly match a part of the solution or is directly entailed by a part of the solution
+    - All the details in a step must be matched, including the specific value and content
+    - You should judge all the ground truth steps for whether there is a match in the solution
+
+## Output Format
+[
+    {{
+        "step_index": <integer>,
+        "judgment": "Matched" | "Unmatched"
+    }},
+    ...
+]
+
+## Additional Rules
+1. **CRITICAL: Output ONLY the JSON array. Do NOT add any text, explanations, or comments before or after the JSON.**
+2. **CRITICAL: Your response must start with [ and end with ]. Nothing else.**
+3. Judge each ground truth step in order without omitting any step.
+4. Do not include markdown code blocks (```json or ```).
+5. Do not add any explanatory text after the JSON array.
+
+## Inputs
+Here are the problem, answer, model solution, and ground truth steps:
+
+[Question]
+{question}
+{answer_options}
+
+[Ground Truth Answer]
+{answer}
+
+[Ground Truth Steps]
+{answer_steps}
+
+[Model Solution]
+{predicted_steps}
